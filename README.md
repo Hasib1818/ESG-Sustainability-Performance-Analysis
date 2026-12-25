@@ -141,11 +141,8 @@ The executive dashboard integrates environmental indicators, carbon intensity an
 
 **Dashboard Preview:**
 
-![ESG Sustainability Dashboard](Figures/esg-sustainability-dashboard-overview.webp)
-
-**Interactive Dashboard Demonstration:**
-
-![ESG Dashboard Demo](Dashboards/Previews/esg-sustainability-dashboard-demo.gif)
+![ESG Dashboard Demo](Dashboard/ESGSustainabilityDashboard.gif)
+[Download ESG Sustainability Dashboard](Figures/ESGSustainabilityDashboard.pbix)
 
 ### 5.2 Integrated ESG KPI Scorecard
 
@@ -160,11 +157,10 @@ The second dashboard provides a consolidated scorecard connecting environmental 
 - Conditional formatting for target achievement.
 - Cross-functional performance monitoring.
 
-![ESG KPI Scorecard](Figures/KPI%20Scorecard.webp)
-
 **Dashboard Demonstration:**
 
-![KPI Scorecard Demo](Dashboards/Previews/KPI%20Scorecard%20Dashboard.gif)
+![KPI Scorecard Demo](Dashboard/KPIScorecardDashboard.gif)
+[Download ESG KPI Scorecard](Dashboard/KPIScorecardDashboard.pbix)
 
 ---
 
