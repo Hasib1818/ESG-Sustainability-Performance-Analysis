@@ -157,7 +157,7 @@ The second dashboard provides a consolidated scorecard connecting environmental 
 - Conditional formatting for target achievement.
 - Cross-functional performance monitoring.
 
-**Dashboard Demonstration:**
+**Dashboard Preview:**
 
 ![KPI Scorecard Demo](Dashboard/KPIScorecardDashboard.gif)
 [Download ESG KPI Scorecard](Dashboard/KPIScorecardDashboard.pbix)
@@ -176,7 +176,7 @@ The analysis identified a near-perfect positive correlation between carbon inten
 
 This relationship suggests that energy-related operational factors are closely associated with carbon intensity and utility expenditure.
 
-![Carbon Intensity Key Influencers](Figures/esg-sustainability-key-influencers.webp)
+![Carbon Intensity Key Influencers](Figures/ESGSustainabilityKeyInfluencers.png)
 
 **Analytical implication:** Monitoring energy consumption, carbon intensity and utility expenditure together can help identify opportunities for operational efficiency and emissions reduction.
 
@@ -204,10 +204,6 @@ Performance status is determined using KPI-specific logic:
 - Higher-is-better indicators: actual performance at or above the target.
 
 Conditional formatting highlights performance deviations and helps identify indicators requiring management attention.
-
-![Monthly ESG KPI Status](Figures/esg-sustainability-kpi-status.webp)
-
-![Power BI KPI Scorecard](Figures/KPI%20Scorecard.webp)
 
 ---
 
@@ -240,7 +236,7 @@ A Star Schema architecture was developed to organise operational data and suppor
 
 One-to-many relationships were established between the central fact table and relevant dimension tables.
 
-![Power BI Data Model](Figures/Screenshot_2026-09-07_035857.webp)
+![Power BI Data Model](Figures/StarSchemaModel.png)
 
 ### DAX Measures
 
@@ -322,29 +318,32 @@ ESG-Sustainability-Performance-Analysis/
 │
 ├── Dashboard/
 │   ├── PowerBI/
-│   │   ├── ESG&SustainableDashboard.pbix
-│   │   └── KPI Scorecard.pbix
+│   │   ├── ESGSustainabilityDashboard.pbix
+│   │   └── KPIScorecardDashboard.pbix
 │   │
 │   └── Previews/
-│       ├── esg-sustainability-dashboard-demo.gif
-│       └── KPI Scorecard Dashboard.gif
+│       ├── ESGSustainabilityDashboard.gif
+│       └── KPIScorecardDashboard.gif
 │
 ├── Data/
-│   ├── Raw_Data/
-│   ├── Processed_Data/
-│   └── Analytical_Data/
+│   ├── BaselineTargetProcessedData/
+│   ├── BaselineTargetRawData1/
+│   ├── BaselineTargetRawData2/
+│   ├── CoRelationAnalysis/
+│   ├── ElectricityConsumptionAndCarbonEmissionsRawData/
+│   ├── ESGManufacturingProcessedData/
+│   └── ESGManufacturingRawData/
 │
 ├── Figures/
-│   ├── esg-sustainability-dashboard-overview.webp
-│   ├── esg-sustainability-key-influencers.webp
-│   ├── esg-sustainability-kpi-status.webp
-│   ├── KPI Scorecard.webp
-│   └── Screenshot_2026-09-07_035857.webp
+│   ├── ESGSustainabilityDashboardOverview.png
+│   ├── ESGSustainabilityKeyInfluencers.png
+│   ├── ESGSustainabilityKPIStatus.png
+│   ├── KPIScorecard.png
+│   └── StarSchemaModel.png
 │
 ├── Report/
-│   ├── ESG_Project_Overview.md
-│   ├── Sustainability_Performance_Report.docx
-│   └── Sustainability_Performance_Report.pdf
+│   ├── SustainabilityPerformanceReport.docx
+│   └── SustainabilityPerformanceReport.pdf
 │
 └── README.md
 ```
@@ -408,6 +407,10 @@ ESG Analytics | Sustainability Performance Monitoring | Power BI | DAX | Power Q
 
 ---
 
-**Project Category:** ESG & Sustainability Analytics  
+**Project Category:** ESG & Sustainability Analytics
+
+**Author:** Hasibul Hasan
+
 **Reporting Period:** 2025  
+
 **Tools:** Microsoft Power BI, Excel, Power Query and DAX
